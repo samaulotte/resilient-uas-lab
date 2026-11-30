@@ -8,7 +8,7 @@ dependencies = [
   "reslab-core",
   "reslab-adapter-mock",
   "typer==0.27.2",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
   "rich==15.0.0",
   "pyyaml==6.0.3",
 ]
